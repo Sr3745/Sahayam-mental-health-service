@@ -1,0 +1,95 @@
+
+{% extends 'layout.html' %}
+
+{% block content %}
+<div class="row">
+    <div class="col-lg-8 mx-auto">
+        <div class="card shadow">
+            <div class="card-header bg-primary text-white">
+                <h2 class="mb-0"><i class="fas fa-robot me-2"></i>Talk to Sahayam AI</h2>
+            </div>
+            <div class="card-body">
+                <div class="alert alert-info">
+                    <i class="fas fa-info-circle me-2"></i>This is a safe space to express your feelings. Your conversations are private and confidential.
+                </div>
+                
+                <div id="chat-messages" class="chat-container mb-3 p-3 border rounded" style="height: 350px; overflow-y: auto;">
+                    <div class="message bot-message">
+                        <div class="message-content">
+                            Hello! I'm Sahayam AI. How are you feeling today? I'm here to listen and help.
+                        </div>
+                    </div>
+                </div>
+                
+                <form id="chat-form" class="d-flex">
+                    <input type="text" id="user-input" class="form-control me-2" placeholder="Type your message here..." required>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+            <div class="card-footer bg-light">
+                <p class="small text-muted mb-0">
+                    <i class="fas fa-shield-alt me-1"></i>
+                    This AI assistant is designed to provide support, but it is not a replacement for professional mental health care. 
+                    If you're in crisis, please use the <a href="/emergency">Emergency Help</a> button.
+                </p>
+            </div>
+        </div>
+        
+        <div class="card mt-4">
+            <div class="card-header">
+                <h3 class="mb-0">How Sahayam AI Can Help</h3>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="d-flex mb-3">
+                            <div class="text-primary me-3">
+                                <i class="fas fa-comment-dots fa-2x"></i>
+                            </div>
+                            <div>
+                                <h4 class="h5">Express Yourself</h4>
+                                <p>Share your thoughts and feelings in a judgment-free space.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex mb-3">
+                            <div class="text-primary me-3">
+                                <i class="fas fa-brain fa-2x"></i>
+                            </div>
+                            <div>
+                                <h4 class="h5">Coping Strategies</h4>
+                                <p>Learn techniques to manage stress, anxiety, and other emotions.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex mb-3">
+                            <div class="text-primary me-3">
+                                <i class="fas fa-link fa-2x"></i>
+                            </div>
+                            <div>
+                                <h4 class="h5">Resource Recommendations</h4>
+                                <p>Get suggestions for helpful articles, videos, and exercises.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex mb-3">
+                            <div class="text-primary me-3">
+                                <i class="fas fa-user-md fa-2x"></i>
+                            </div>
+                            <div>
+                                <h4 class="h5">Professional Referrals</h4>
+                                <p>Get connected to mental health professionals when needed.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

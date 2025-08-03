@@ -1,0 +1,213 @@
+
+{% extends 'layout.html' %}
+
+{% block content %}
+<h1 class="mb-4">For Parents & Guardians</h1>
+<p class="lead">Resources to help you support your child's mental health and wellbeing.</p>
+
+<div class="row align-items-center mb-5">
+    <div class="col-lg-6 order-lg-2">
+        <img src="https://img.freepik.com/free-vector/family-with-teenager-psychologist-illustration_74855-5292.jpg" alt="Parent support illustration" class="img-fluid rounded">
+    </div>
+    <div class="col-lg-6 order-lg-1">
+        <h2 class="h3 mb-3">Understanding Adolescent Mental Health</h2>
+        <p>The teenage years and early adulthood are crucial periods for mental health development. Young people may experience rapid physical, emotional, and social changes that can sometimes lead to mental health challenges.</p>
+        <p>As a parent or guardian, your support and understanding can make a significant difference in your child's mental health journey.</p>
+        <a href="#parenting-tips" class="btn btn-primary mt-3">
+            <i class="fas fa-arrow-down me-2"></i>Explore Parenting Tips
+        </a>
+    </div>
+</div>
+
+<hr>
+
+<div id="parenting-tips" class="row g-4 my-4">
+    <h2 class="text-center mb-4">Tips for Supporting Your Child</h2>
+    
+    <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body text-center">
+                <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center mx-auto mb-3" style="width: 70px; height: 70px;">
+                    <i class="fas fa-comment-dots fa-2x"></i>
+                </div>
+                <h3 class="card-title h4">Open Communication</h3>
+                <ul class="text-start">
+                    <li>Create a judgment-free environment for conversations</li>
+                    <li>Listen actively without immediately trying to solve problems</li>
+                    <li>Validate their feelings, even if you don't understand them</li>
+                    <li>Be available to talk when they're ready</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body text-center">
+                <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center mx-auto mb-3" style="width: 70px; height: 70px;">
+                    <i class="fas fa-eye fa-2x"></i>
+                </div>
+                <h3 class="card-title h4">Recognize Warning Signs</h3>
+                <ul class="text-start">
+                    <li>Persistent sadness or withdrawal from friends and activities</li>
+                    <li>Excessive worry or fear</li>
+                    <li>Drastic changes in behavior, personality, or sleeping habits</li>
+                    <li>Difficulty concentrating or declining academic performance</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body text-center">
+                <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center mx-auto mb-3" style="width: 70px; height: 70px;">
+                    <i class="fas fa-hands-helping fa-2x"></i>
+                </div>
+                <h3 class="card-title h4">Seek Help When Needed</h3>
+                <ul class="text-start">
+                    <li>Don't wait for a crisis to get support</li>
+                    <li>Consult with school counselors as a first step</li>
+                    <li>Normalize seeking professional help</li>
+                    <li>Involve your child in the process of finding support</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card mb-5">
+    <div class="card-header bg-primary text-white">
+        <h3 class="mb-0">Common Scenarios & Responses</h3>
+    </div>
+    <div class="card-body">
+        <div class="accordion" id="parentingScenarios">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#scenario1">
+                        "My child doesn't want to go to school and complains of stomach aches frequently"
+                    </button>
+                </h2>
+                <div id="scenario1" class="accordion-collapse collapse show" data-bs-parent="#parentingScenarios">
+                    <div class="accordion-body">
+                        <p>This could be a sign of school-related anxiety. Physical symptoms like stomach aches are common manifestations of anxiety in young people.</p>
+                        <h5>What you can do:</h5>
+                        <ul>
+                            <li>Talk gently to understand what aspects of school are causing distress</li>
+                            <li>Rule out medical causes with a healthcare provider</li>
+                            <li>Work with school counselors to address potential issues like bullying or academic pressure</li>
+                            <li>Consider consulting a mental health professional if symptoms persist</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#scenario2">
+                        "My teenager has become withdrawn and spends all their time in their room"
+                    </button>
+                </h2>
+                <div id="scenario2" class="accordion-collapse collapse" data-bs-parent="#parentingScenarios">
+                    <div class="accordion-body">
+                        <p>While some desire for privacy is normal during adolescence, significant withdrawal could indicate depression or other concerns.</p>
+                        <h5>What you can do:</h5>
+                        <ul>
+                            <li>Create low-pressure opportunities for interaction, like family meals or brief check-ins</li>
+                            <li>Express concern without judgment: "I've noticed you're spending more time alone lately, and I'm wondering how you're feeling"</li>
+                            <li>Suggest activities they used to enjoy as a way to reconnect</li>
+                            <li>If isolation continues or worsens, consider professional support</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#scenario3">
+                        "My child is extremely stressed about exams and academic performance"
+                    </button>
+                </h2>
+                <div id="scenario3" class="accordion-collapse collapse" data-bs-parent="#parentingScenarios">
+                    <div class="accordion-body">
+                        <p>Academic pressure is one of the leading causes of stress among students in Kerala.</p>
+                        <h5>What you can do:</h5>
+                        <ul>
+                            <li>Emphasize that their worth is not tied to academic performance</li>
+                            <li>Help them develop practical study habits and time management skills</li>
+                            <li>Encourage breaks and physical activity during study periods</li>
+                            <li>Consider if your own expectations might be contributing to their stress</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-lg-6">
+        <div class="card h-100">
+            <div class="card-header bg-primary text-white">
+                <h3 class="mb-0">Parent Support Groups</h3>
+            </div>
+            <div class="card-body">
+                <p>Connect with other parents facing similar challenges:</p>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item">
+                        <strong>Thiruvananthapuram Parent Network</strong><br>
+                        Meets every 2nd Saturday at Government Girls HSS<br>
+                        Contact: 9876543210
+                    </li>
+                    <li class="list-group-item">
+                        <strong>Kochi Parents United</strong><br>
+                        Online meetings every Wednesday at 7 PM<br>
+                        Email: kochiparents@example.com
+                    </li>
+                    <li class="list-group-item">
+                        <strong>Thrissur Mental Health Family Support</strong><br>
+                        Monthly meetings at District Hospital<br>
+                        Contact: 9876543211
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-lg-6">
+        <div class="card h-100">
+            <div class="card-header bg-primary text-white">
+                <h3 class="mb-0">Resources for Parents</h3>
+            </div>
+            <div class="card-body">
+                <div class="list-group">
+                    <a href="#" class="list-group-item list-group-item-action">
+                        <div class="d-flex w-100 justify-content-between">
+                            <h5 class="mb-1">Understanding Teen Depression</h5>
+                            <small>PDF Guide</small>
+                        </div>
+                        <p class="mb-1">A comprehensive guide to recognizing and responding to depression in teenagers.</p>
+                    </a>
+                    <a href="#" class="list-group-item list-group-item-action">
+                        <div class="d-flex w-100 justify-content-between">
+                            <h5 class="mb-1">How to Talk About Mental Health</h5>
+                            <small>Video</small>
+                        </div>
+                        <p class="mb-1">Expert advice on starting conversations about mental health with your child.</p>
+                    </a>
+                    <a href="#" class="list-group-item list-group-item-action">
+                        <div class="d-flex w-100 justify-content-between">
+                            <h5 class="mb-1">Balancing Academic Expectations</h5>
+                            <small>Article</small>
+                        </div>
+                        <p class="mb-1">Strategies for supporting academic success without harmful pressure.</p>
+                    </a>
+                </div>
+            </div>
+            <div class="card-footer">
+                <a href="/resources" class="btn btn-outline-primary">View All Resources</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

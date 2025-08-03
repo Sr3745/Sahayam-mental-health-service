@@ -1,0 +1,36 @@
+use technlogy to identify and find solutions that makes a real impact on society. you are free choose any domain and develop a website ,app or any tech based solution that drives postive change...."Sahayam" – Mental Health Awareness & Support App
+Purpose:
+To provide accessible, free, and stigma-free mental health support to school and college students in Kerala.
+
+Key Features:
+
+List of Free Mental Health Clinics & Counselors
+Database of psychologists, counselors, and therapy centers (government and NGO-based)
+Filters by location to help students find support nearby
+Direct contact and appointment booking for free counseling sessions
+Emergency Help Button
+One-tap SOS feature to connect with:
+Mental health helplines (DISHA helpline, Snehi, iCall, etc.)
+Local crisis support centers
+Suicide prevention organizations
+Awareness & Self-Help Resources
+Mental health guides on depression, anxiety, stress, and exam fear
+Video sessions by experts on managing academic pressure and self-care
+Myths vs. Facts section to fight mental health stigma in Kerala
+AI-Based Mental Health Chatbot
+Confidential AI-powered assistant for students to express their emotions
+Mood tracking and coping strategies for stress and anxiety
+Recommends articles, meditation exercises, and local counselors
+Student & Parent Awareness Section
+Workshops & Webinars Calendar listing upcoming mental health events in colleges and schools
+Parental Guidance Section to help parents understand how to support their children
+Tech Stack & Implementation
+Frontend: React Native (for Android and iOS)
+Backend: Node.js + Firebase (for real-time updates)
+Database: MongoDB (stores mental health clinic information)
+AI Chatbot: GPT-based with NLP for student queries
+API Integrations: Google Maps (for clinic locations), Government Mental Health Helpline API
+Potential Impact in Kerala
+Reduces stigma by encouraging students to seek help without fear
+Provides quick access to crisis support through the emergency help button
+Improves mental health awareness by educating students, parents, and teachers

@@ -1,0 +1,126 @@
+
+{% extends 'layout.html' %}
+
+{% block content %}
+<div class="alert alert-danger p-4 mb-4">
+    <h2 class="alert-heading"><i class="fas fa-exclamation-triangle me-2"></i>Emergency Help</h2>
+    <p class="lead">If you or someone you know is in immediate danger, please call 112 (Emergency Services) right away.</p>
+</div>
+
+<div class="row">
+    <div class="col-lg-8">
+        <div class="card mb-4">
+            <div class="card-header bg-primary text-white">
+                <h3 class="mb-0">Mental Health Helplines</h3>
+            </div>
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-hover">
+                        <thead>
+                            <tr>
+                                <th>Service</th>
+                                <th>Number</th>
+                                <th>Description</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for helpline in helplines %}
+                            <tr>
+                                <td>{{ helpline.name }}</td>
+                                <td>{{ helpline.number }}</td>
+                                <td>{{ helpline.description }}</td>
+                                <td>
+                                    <a href="tel:{{ helpline.number }}" class="btn btn-danger btn-sm">
+                                        <i class="fas fa-phone me-1"></i> Call Now
+                                    </a>
+                                </td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div class="card mb-4">
+            <div class="card-header bg-primary text-white">
+                <h3 class="mb-0">Crisis Centers in Kerala</h3>
+            </div>
+            <div class="card-body">
+                <div class="accordion" id="crisisCenters">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#center1">
+                                Thiruvananthapuram District Mental Health Program
+                            </button>
+                        </h2>
+                        <div id="center1" class="accordion-collapse collapse show" data-bs-parent="#crisisCenters">
+                            <div class="accordion-body">
+                                <p><strong>Address:</strong> General Hospital Campus, Thiruvananthapuram</p>
+                                <p><strong>Contact:</strong> 0471-2320826</p>
+                                <p><strong>Services:</strong> 24/7 crisis intervention, walk-in counseling, psychiatric services</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#center2">
+                                Kochi Mental Health Emergency Response
+                            </button>
+                        </h2>
+                        <div id="center2" class="accordion-collapse collapse" data-bs-parent="#crisisCenters">
+                            <div class="accordion-body">
+                                <p><strong>Address:</strong> General Hospital, Ernakulam</p>
+                                <p><strong>Contact:</strong> 0484-2755000</p>
+                                <p><strong>Services:</strong> Emergency psychiatric care, counseling, referrals</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#center3">
+                                Kozhikode District Mental Health Center
+                            </button>
+                        </h2>
+                        <div id="center3" class="accordion-collapse collapse" data-bs-parent="#crisisCenters">
+                            <div class="accordion-body">
+                                <p><strong>Address:</strong> Mental Health Center, Medical College, Kozhikode</p>
+                                <p><strong>Contact:</strong> 0495-2350275</p>
+                                <p><strong>Services:</strong> Crisis stabilization, mental health assessment, youth services</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-4">
+        <div class="card bg-light mb-4">
+            <div class="card-body">
+                <h3>When to Seek Emergency Help</h3>
+                <ul class="list-group list-group-flush mt-3">
+                    <li class="list-group-item bg-light"><i class="fas fa-exclamation-circle text-danger me-2"></i>Thoughts of harming yourself or others</li>
+                    <li class="list-group-item bg-light"><i class="fas fa-exclamation-circle text-danger me-2"></i>Suicide plans or attempts</li>
+                    <li class="list-group-item bg-light"><i class="fas fa-exclamation-circle text-danger me-2"></i>Severe panic attacks</li>
+                    <li class="list-group-item bg-light"><i class="fas fa-exclamation-circle text-danger me-2"></i>Feeling completely overwhelmed or out of control</li>
+                    <li class="list-group-item bg-light"><i class="fas fa-exclamation-circle text-danger me-2"></i>Drug or alcohol overdose</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card border-primary mb-4">
+            <div class="card-header bg-primary text-white">
+                <h3 class="mb-0">Quick Resources</h3>
+            </div>
+            <div class="card-body">
+                <a href="/resources?category=Anxiety" class="btn btn-outline-primary mb-2 d-block">Anxiety Coping Techniques</a>
+                <a href="/resources?category=Depression" class="btn btn-outline-primary mb-2 d-block">Depression Resources</a>
+                <a href="/resources?category=Self-Care" class="btn btn-outline-primary mb-2 d-block">Self-Care Guides</a>
+                <a href="/chatbot" class="btn btn-outline-primary d-block">Talk to AI Assistant</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

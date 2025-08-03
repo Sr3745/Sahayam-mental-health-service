@@ -1,0 +1,116 @@
+
+{% extends 'layout.html' %}
+
+{% block content %}
+<h1 class="mb-4">Mental Health Resources</h1>
+<p class="lead">Educational materials and self-help guides to understand and manage mental health.</p>
+
+<div class="card mb-4">
+    <div class="card-body">
+        <form method="get" action="/resources" class="row g-3">
+            <div class="col-md-6">
+                <label for="category" class="form-label">Filter by Category</label>
+                <select name="category" id="category" class="form-select">
+                    <option value="">All Categories</option>
+                    <option value="Stress">Stress</option>
+                    <option value="Anxiety">Anxiety</option>
+                    <option value="Depression">Depression</option>
+                    <option value="Self-Care">Self-Care</option>
+                </select>
+            </div>
+            <div class="col-md-6 d-flex align-items-end">
+                <button type="submit" class="btn btn-primary">
+                    <i class="fas fa-filter me-2"></i>Filter Resources
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="row g-4">
+    {% for resource in resources %}
+    <div class="col-lg-6">
+        <div class="card h-100 shadow-sm">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <span class="badge bg-primary">{{ resource.category }}</span>
+                <span class="badge bg-secondary">{{ resource.type }}</span>
+            </div>
+            <div class="card-body">
+                <h3 class="card-title h5">{{ resource.title }}</h3>
+                <p class="card-text text-muted">Source: {{ resource.source }}</p>
+                
+                {% if resource.type == 'Article' %}
+                <div class="article-content">
+                    <p>{{ resource.content }}</p>
+                </div>
+                {% elif resource.type == 'Video' %}
+                <div class="video-link">
+                    <a href="{{ resource.content }}" target="_blank" class="btn btn-outline-primary">
+                        <i class="fas fa-play me-2"></i>Watch Video
+                    </a>
+                </div>
+                {% elif resource.type == 'Guide' %}
+                <div class="guide-content">
+                    <p>{{ resource.content }}</p>
+                </div>
+                {% endif %}
+            </div>
+            <div class="card-footer bg-white">
+                <button class="btn btn-sm btn-outline-secondary">
+                    <i class="fas fa-bookmark me-2"></i>Save
+                </button>
+                <button class="btn btn-sm btn-outline-primary ms-2">
+                    <i class="fas fa-share-alt me-2"></i>Share
+                </button>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+
+{% if not resources %}
+<div class="alert alert-info my-4">
+    <i class="fas fa-info-circle me-2"></i>No resources found for the selected category. Please try a different filter.
+</div>
+{% endif %}
+
+<div class="card mt-5">
+    <div class="card-body">
+        <h3>Myths vs. Facts about Mental Health</h3>
+        <div class="row mt-3">
+            <div class="col-md-6">
+                <div class="card mb-3 bg-light">
+                    <div class="card-body">
+                        <h5 class="text-danger"><i class="fas fa-times-circle me-2"></i>Myth</h5>
+                        <p>Mental health problems are a sign of weakness.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card mb-3 bg-light">
+                    <div class="card-body">
+                        <h5 class="text-success"><i class="fas fa-check-circle me-2"></i>Fact</h5>
+                        <p>Mental health conditions are medical conditions, not character flaws.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card mb-3 bg-light">
+                    <div class="card-body">
+                        <h5 class="text-danger"><i class="fas fa-times-circle me-2"></i>Myth</h5>
+                        <p>You can just "snap out of it" or "try harder" to overcome mental health issues.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card mb-3 bg-light">
+                    <div class="card-body">
+                        <h5 class="text-success"><i class="fas fa-check-circle me-2"></i>Fact</h5>
+                        <p>Mental health conditions require proper treatment, just like physical illnesses.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
